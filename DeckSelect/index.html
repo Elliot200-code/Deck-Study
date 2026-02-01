@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="../DataProcessing/dataManager.js"></script>
+    <script src="JavaScripts/deleteConfirmationBox.js"></script>
+    <script src="JavaScripts/flashcardSettingsBox.js"></script>
+    <script src="JavaScripts/main.js"></script>
+
+</head>
+<body>
+    <div id="cardsListDiv">
+
+    </div>
+    <div id="deleteConfirmation">
+        <div class="deleteTopRow">
+            <span class="settingsLabel">Are you sure?</span>
+            <button class="xBtn" id="deleteXXBtn" onclick="hideConfirmationBox()">X</button>
+        </div>
+        <div color="#0f4" id="warningText">Deleting this deck removes it permanantly, and it cannot be recovered.</div>
+        <div id="deleteButtons">
+            <button id="deleteForeverButton" onclick="deleteDeckForever()">Delete Forever</button>
+            <button id="deleteCancellationButton" onclick="hideConfirmationBox()">Cancel</button>
+
+        </div>
+    </div>
+    <div id="flashcardSettingsBox">
+    <div class="deleteTopRow">
+        <span class="settingsLabel">Settings:</span>
+        <button class="xBtn" id="flashcardsXBtn">X</button>
+    </div>
+        <div class="settingsDivClass">
+            <span>Guess the: </span><button id="flashcardGuessBtn"></button>
+        </div>
+         <div class="settingsDivClass">
+            <span>Shuffle: </span><button id="flashcardShuffleBtn" onclick="toggleShuffle()">hi</button>
+        </div>
+        <div class="goSurround">
+            <button class="goBtn" id="flashcardGoBtn">Let's Go!</button>
+        </div>
+    </div>
+    <div id="bottomDiv">
+        <input type="file" id="uploadFile">
+        <button onclick="createNewDeck()" id="newDeckBtn">New Deck</button>
+        <label for="uploadFile" id="fileLabel">Import Card Deck</label>
+    </div>
+
+</body>
+</html>

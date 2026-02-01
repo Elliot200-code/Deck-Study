@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="../DataProcessing/dataManager.js"></script>
+    <script src="JavaScripts/main.js"></script>
+</head>
+<body>
+    <div id="mainDiv">
+        <div id="flashcardSurroundDiv">
+            <div id="flashcardDiv"></div>
+        </div>
+        <div id="buttonContainer">
+            <button id="wrongBtn" class="buttonClass">Incorrect</button>
+            <button id="flipBtn" class="buttonClass">Flip</button>
+            <button id="correctBtn" class="buttonClass">Correct</button>
+        </div>
+        <div id="secondaryButtonContainer">
+            <button id="restartBtn" class="buttonClass" onclick="window.location.reload()">Restart</button>
+            <button id="redoBtn" class="buttonClass">Redo Missed</button>
+            <button id="exitBtn" class="buttonClass" onclick="window.close()">Exit</button>
+        </div>
+        <div id="answerLockInDiv">
+            <textarea placeholder="Lock in your answer (ignored by program)" name="" id="lockInText"></textarea>
+        </div>
+    </div>
+</body>
+</html>

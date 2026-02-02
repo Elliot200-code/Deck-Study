@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="../DataProcessing/dataManager.js"></script>
+    <script src="JavaScripts/main.js"></script>
+    <title>Document</title>
+</head>
+<body>
+    <div id="labelDiv">
+        <span id="titleSpan">Title: </span>
+        <input type="text" placeholder="Title" id="titleTextBox">
+        <br>
+        <span id="authorSpan">Author: </span>
+        <input type="text" placeholder="Author" id="authorTextBox">
+        <span id="idSpan">ID: </span>
+        <span id="idText">0.651651651</span>
+    </div>
+    <div id="cardCreationDiv">
+       <div class="singleCardDiv">
+            <textarea class="definitionBox" placeholder="Definition"></textarea>
+            <textarea class="termBox" placeholder="Term"></textarea>
+            <div class="buttonsDiv">
+                <button class="upBtn" onclick="moveUp(this)">Up</button>
+                <button class="downBtn" onclick="moveDown(this)">Down</button>
+                <br>
+                <button class="addBtn" onclick="insertCard(this)">+</button>
+                <button class="subtractBtn" onclick="deleteCard(this)">-</button>
+            </div>
+        </div>
+
+
+
+    </div>
+            <div id="bottomDiv">
+                <button id="saveButton" onclick="saveDeck('')">Save</button>
+            </div>
+
+    </body>
+</html>

@@ -1,0 +1,264 @@
+body
+{
+    background-color:#222;
+}
+
+.deckOptionDiv
+{
+    background-color: #555;
+    border-radius: 1vh;
+    padding:2vh;
+    margin: 2vh;
+
+}
+
+.topRow
+{
+    display:flex;
+}
+
+.clickableOption
+{
+    font-size: large;
+    border:none;
+    background:none;
+    color:white;
+}
+
+
+.clickableOption:hover
+{
+    color:blue;
+
+}
+
+#deleteButtons{
+    position:absolute;
+    left: 0;
+    bottom: 0;
+    justify-content: right;
+    padding: 1vh;
+}
+
+#deleteForeverButton{
+    padding:1vh;
+    background-color:red;
+}
+
+#deleteCancellationButton{
+    padding:1vh;
+    background-color:aquamarine;
+}
+
+#warningText{
+    color: aqua;
+    font-size: large;
+    margin: 1vh;
+    margin-top: 3vh;
+    padding: 0vh;
+}
+
+.deckIdSpan
+{
+    display:none;
+}
+
+#deleteConfirmation{
+    display: none;
+    flex-direction: column;
+    padding: 1vh;
+    border: 2px solid white;
+    border-radius: 1vh;
+    height: 40vh;
+    width: calc(40vh*1.5);
+    background-color: rgb(8, 0, 93);
+    position:absolute;
+    top:calc(30vh);
+    left:calc(50vw - 40vh);
+}
+
+#flashcardSettingsBox{
+    justify-content: center;
+    display: none;
+    padding: 1vh;
+    border: 2px solid white;
+    border-radius: 1vh;
+    height: 40vh;
+    width: calc(40vh*1.5);
+    background-color: rgb(8, 0, 93);
+    position:absolute;
+    top:calc(30vh);
+    left:calc(50vw - 40vh);
+}
+
+.settingsLabel{
+    font-size: larger;
+    justify-self: left;
+    color:aquamarine;
+    margin:1vh;
+}
+
+.settingsDivClass{
+    border-radius: .5vh;
+    margin:1vh;
+    padding:1vh;
+    background-color: #555;
+    font-size: large;
+    color: rgb(255, 255, 255);
+}
+
+.settingsButton{
+    padding:1vh;
+    justify-self: right;
+}
+
+.deleteTopRow
+{
+    display: flex;
+}
+
+.xBtn{
+    border:none;
+    color:red;
+    display: block;
+    background:transparent;
+    font-size: larger;
+    margin-left: auto;
+}
+
+.xBtn:hover{
+    opacity: 1;
+    background-color: red;
+    color: white;
+}
+
+.goSurround{
+    display: flex;
+    justify-content: center;
+    width: 60vh;
+}
+
+.goBtn{
+    justify-self: center;
+    padding:1vh;
+    border:2px solid black;
+    background-color: aquamarine;
+}
+
+.goBtn:hover{
+
+    background-color: #0f8;
+}
+
+.goBtn:active{
+    background-color: green;
+}
+
+#uploadFile{
+    display:none;
+}
+
+#newDeckBtn
+{
+    padding: 1vh;
+    border-radius: 3px;
+    color: white;
+    margin: .5vh;
+    font-size: 4vh;
+    background-color:lightgreen;
+    border: 3px solid white;
+}
+
+#newDeckBtn:hover
+{
+    background-color: aquamarine;
+}
+
+#newDeckBtn:active
+{
+    background-color: green;
+}
+
+#bottomDiv{
+    justify-content: right;
+    position:absolute;
+    display: flex;
+    bottom:0px;
+    left:0px;
+    height:8vh;
+    background-color: darkblue;
+    width: 100%;
+}
+
+#fileLabel{
+    padding: 1vh;
+    border-radius: 3px;
+    color: white;
+    margin: .5vh;
+    font-size: 4vh;
+    border: 2px dashed white;
+}
+
+#fileLabel:hover{
+    border: #0f8 2px dashed;
+    color:#0f8;
+}
+
+#fileLabel:active{
+    border: #08f 2px dashed;
+    color:#08f;
+}
+
+.btnsDiv{
+    margin-left: auto;
+}
+
+.metadataTxt{
+    color:crimson;
+    margin:5px;
+    margin-right: 20px;
+}
+
+.btnsDiv > button, .btnsDiv > a > button
+{
+    padding: 8px;
+    border-radius: 5px;
+    border: 2px solid black;
+}
+
+.btnsDiv > button:active,
+.btnsDiv > a > button:active
+{
+    filter:brightness(.5);
+}
+
+.deleteDeck
+{
+    background-color:red;
+}
+
+.editDeckMessage
+{
+    background-color:mediumspringgreen;
+}
+
+.exportButton
+{
+    background-color:mediumturquoise;
+}
+
+
+.deleteDeck:hover
+{
+    background-color:pink;
+}
+
+.editDeckMessage:hover
+{
+    background-color:lightgreen;
+}
+
+.exportButton:hover
+{
+    background-color:lightblue;
+}
